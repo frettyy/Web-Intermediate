@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>App</title>
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+
+    <link rel="stylesheet" href="/styles/styles.css" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0b5cff" />
+    <script type="module" crossorigin src="/assets/index-DWZTGbYH.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DzXiiUer.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header>
+      <div class="main-header container">
+        <a class="brand-name" href="#/">App</a>
+
+        <nav id="navigation-drawer" class="navigation-drawer" aria-label="Main">
+          <ul id="nav-list" class="nav-list">
+            <a href="#/" data-route="/">Beranda</a>
+            <a href="#/add" data-route="/add">Tambah</a>
+            <a href="#/register" data-route="/register">Register</a>
+            <a href="#/storage" data-route="/storage">Storage</a>
+            <a href="#/bookmark" data-route="/bookmark">Bookmark</a>
+          </ul>
+        </nav>
+
+        <button
+          id="drawer-button"
+          class="drawer-button"
+          aria-expanded="false"
+          aria-controls="navigation-drawer"
+        >
+          ☰
+        </button>
+        <button id="btn-install" style="margin-left: 8px; display: none">
+          Install
+        </button>
+        <button
+          id="btn-download-stories"
+          style="margin-left: 8px; display: none"
+        >
+          Download Stories (Offline)
+        </button>
+        <div class="story-item">
+          <div class="story-info">
+            <!-- nama, tanggal, desc -->
+          </div>
+
+          <div class="story-item-actions">
+            <button class="btn-bookmark" title="Simpan / Sukai">♡</button>
+            <button class="btn-download" title="Download">⭳</button>
+          </div>
+        </div>
+
+        <button
+          id="btn-push-toggle"
+          style="margin-left: 8px; display: inline-block"
+        >
+          Enable Push
+        </button>
+        <span
+          id="push-status"
+          style="margin-left: 8px; font-size: 0.9rem; color: #222"
+          >Push: unknown</span
+        >
+      </div>
+    </header>
+
+    <main
+      id="main-content"
+      class="main-content"
+      tabindex="-1"
+      role="main"
+    ></main>
+
+    <!-- Leaflet JS -->
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+
+    <!-- Service worker registration is handled in the module entry `src/scripts/index.js` -->
+  </body>
+</html>

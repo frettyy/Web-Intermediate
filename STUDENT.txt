@@ -1,0 +1,2 @@
+APP_URL=https://dapper-scone-478169.netlify.app/
+MAP_SERVICE_API_KEY=<api_key>
